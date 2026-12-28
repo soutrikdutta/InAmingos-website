@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support a Cause — InAmigos Foundation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="liquid-canvas" aria-hidden="true">
+    <span class="bokeh-orb bokeh-orb--1"></span>
+    <span class="bokeh-orb bokeh-orb--2"></span>
+    <span class="bokeh-orb bokeh-orb--3"></span>
+    <span class="bokeh-orb bokeh-orb--4"></span>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scroll-progress-bar"></div></div>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="InAmigos Foundation Home">
+        <svg class="brand-logo__mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="32" cy="10" r="4.2" fill="#E63946"/>
+          <path d="M26 16L32 25L38 16C36 14.5 28 14.5 26 16Z" fill="#E63946"/>
+          <circle cx="52" cy="24" r="4.2" fill="#7B2CBF"/>
+          <path d="M47 20L38 28L49 32C51 29 50 22 47 20Z" fill="#7B2CBF"/>
+          <circle cx="45" cy="49" r="4.2" fill="#1D9A58"/>
+          <path d="M48 42L37 37L40 49C43 49 47 46 48 42Z" fill="#1D9A58"/>
+          <circle cx="19" cy="49" r="4.2" fill="#F4A261"/>
+          <path d="M24 49L27 37L16 42C17 46 21 49 24 49Z" fill="#F4A261"/>
+          <circle cx="12" cy="24" r="4.2" fill="#0077B6"/>
+          <path d="M15 32L26 28L17 20C14 22 13 29 15 32Z" fill="#0077B6"/>
+          <circle cx="32" cy="32" r="9.5" fill="#E63946"/>
+          <text x="32" y="35.5" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5" font-weight="800" letter-spacing="0.4">IAF</text>
+        </svg>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">InAmigos<sup>®</sup></span>
+          <span class="brand-logo__sub">FOUNDATION</span>
+          <span class="brand-logo__tagline">Uniting Minds for Change</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-nav-trigger aria-expanded="false">
+            About Us
+            <svg class="nav-link__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="our-story.html">Our Story</a>
+            <a href="milestones.html">Milestones</a>
+            <a href="vision-mission.html">Vision &amp; Mission</a>
+            <a href="values-approach.html">Values &amp; Approach</a>
+            <a href="leadership.html">Leadership Team</a>
+            <a href="governance.html">Governance &amp; Accountability</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-nav-trigger aria-expanded="false">
+            Our Work
+            <svg class="nav-link__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="causes.html">All Causes</a>
+            <a href="causes.html#sewa">Sewa</a>
+            <a href="causes.html#bachpanshala">BachpanShala</a>
+            <a href="causes.html#jeev">Jeev</a>
+            <a href="causes.html#udaan">Udaan</a>
+            <a href="causes.html#prakriti">Prakriti</a>
+            <a href="causes.html#vikas">Vikas</a>
+            <a href="causes.html#new">New</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-nav-trigger aria-expanded="false">
+            Get Involved
+            <svg class="nav-link__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="volunteer.html">Volunteer With Us</a>
+            <a href="volunteer.html#events">Events &amp; Activities</a>
+            <div class="nav-sub-group">
+              <button type="button" class="nav-sub-trigger" data-sub-trigger aria-expanded="false">
+                Intern With Us
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="nav-sub-panel">
+                <div>
+                  <a href="causes.html#vikas">Overview</a>
+                  <a href="volunteer.html">Browse Internship Opportunities</a>
+                </div>
+              </div>
+            </div>
+            <a href="volunteer.html#ambassador">Ambassador Programme</a>
+            <a href="volunteer.html#faculty">Honorary Faculty Members</a>
+            <a href="volunteer.html#csr">Corporate &amp; CSR Engagement</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-nav-trigger aria-expanded="false">
+            Resources
+            <svg class="nav-link__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="resources.html">Resource Centre</a>
+            <a href="resources.html#gallery">Gallery</a>
+            <a href="resources.html#reports">Annual Reports</a>
+            <a href="resources.html#reports">Financial Reports</a>
+            <a href="resources.html#certificates">Registration Certificates</a>
+            <a href="resources.html#blog">Blog &amp; Foundation Updates</a>
+            <a href="resources.html#stories">Stories of Change</a>
+            <a href="resources.html#testimonials">Testimonials</a>
+            <a href="resources.html#media">Media / Press</a>
+            <a href="resources.html#privacy">Privacy Policy</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-nav-trigger aria-expanded="false">
+            Contact Us
+            <svg class="nav-link__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown" style="left: auto; right: 0; transform-origin: top right;">
+            <a href="contact.html">Get in Touch</a>
+            <a href="contact.html#faq">FAQ</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to light mode" aria-pressed="true" title="Toggle Light / Dark theme">
+          <svg class="theme-toggle__sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="theme-toggle__moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <span class="brand-logo__name">InAmigos<sup>®</sup> Foundation</span>
+      <button type="button" class="mobile-drawer__close" id="mobile-drawer-close" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav>
+      <div class="mobile-accordion-item"><a href="index.html" class="mobile-accordion-trigger">Home</a></div>
+
+      <div class="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+          About Us
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-accordion-panel">
+          <div>
+            <a href="our-story.html">Our Story</a>
+            <a href="milestones.html">Milestones</a>
+            <a href="vision-mission.html">Vision &amp; Mission</a>
+            <a href="values-approach.html">Values &amp; Approach</a>
+            <a href="leadership.html">Leadership Team</a>
+            <a href="governance.html">Governance &amp; Accountability</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+          Our Work
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-accordion-panel">
+          <div>
+            <a href="causes.html">All Causes</a>
+            <a href="causes.html#sewa">Sewa</a>
+            <a href="causes.html#bachpanshala">BachpanShala</a>
+            <a href="causes.html#jeev">Jeev</a>
+            <a href="causes.html#udaan">Udaan</a>
+            <a href="causes.html#prakriti">Prakriti</a>
+            <a href="causes.html#vikas">Vikas</a>
+            <a href="causes.html#new">New</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+          Get Involved
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-accordion-panel">
+          <div>
+            <a href="volunteer.html">Volunteer With Us</a>
+            <a href="volunteer.html#events">Events &amp; Activities</a>
+            <a href="causes.html#vikas">Intern With Us — Overview</a>
+            <a href="volunteer.html">Browse Internship Opportunities</a>
+            <a href="volunteer.html#ambassador">Ambassador Programme</a>
+            <a href="volunteer.html#faculty">Honorary Faculty Members</a>
+            <a href="volunteer.html#csr">Corporate &amp; CSR Engagement</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+          Resources
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-accordion-panel">
+          <div>
+            <a href="resources.html">Resource Centre</a>
+            <a href="resources.html#gallery">Gallery</a>
+            <a href="resources.html#reports">Annual Reports</a>
+            <a href="resources.html#reports">Financial Reports</a>
+            <a href="resources.html#certificates">Registration Certificates</a>
+            <a href="resources.html#blog">Blog &amp; Foundation Updates</a>
+            <a href="resources.html#stories">Stories of Change</a>
+            <a href="resources.html#testimonials">Testimonials</a>
+            <a href="resources.html#media">Media / Press</a>
+            <a href="resources.html#privacy">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+          Contact Us
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-accordion-panel">
+          <div>
+            <a href="contact.html">Get in Touch</a>
+            <a href="contact.html#faq">FAQ</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div style="margin-top: 1.5rem; display: grid; gap: 0.75rem;">
+      <a href="donate.html" class="btn btn--primary" style="width: 100%;">Support a cause ♡</a>
+      <a href="volunteer.html" class="btn btn--outline-dark" style="width: 100%;">Join as Volunteer</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <span>Donate</span></div>
+        <h1 class="page-hero__title">Support a cause that matters to you.</h1>
+        <p class="page-hero__desc">Every contribution helps fund meals, school supplies, animal care, women’s skill workshops, and tree plantation drives across India. 80G tax-exempt eligible.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container" style="max-width: 720px;">
+        <form class="newsletter-card" data-interactive-form data-success-msg="Thank you for your generosity! Redirecting to secure payment summary...">
+          <h2 style="font-family: var(--font-display); font-size: 1.6rem; margin-bottom: 1.25rem;">Make a Contribution</h2>
+
+          <label for="donate-cause" style="font-weight: 600; font-size: 0.9rem; margin-bottom: 0.4rem; display: block;">Select Cause</label>
+          <select id="donate-cause" class="input-field" style="margin-bottom: 1.25rem;">
+            <option value="general">General Fund (Where Needed Most)</option>
+            <option value="sewa">Project Sewa — Food &amp; Clothing</option>
+            <option value="bachpanshala">Project BachpanShala — Children &amp; Education</option>
+            <option value="jeev">Project Jeev — Animal Welfare</option>
+            <option value="udaan">Project Udaan — Women’s Empowerment</option>
+            <option value="prakriti">Project Prakriti — Environment</option>
+            <option value="vikas">Project Vikas — Skills &amp; Opportunity</option>
+          </select>
+
+          <label style="font-weight: 600; font-size: 0.9rem; margin-bottom: 0.5rem; display: block;">Choose Amount (INR)</label>
+          <div class="amount-grid">
+            <button type="button" class="amount-chip" data-amount="500">₹500</button>
+            <button type="button" class="amount-chip is-selected" data-amount="1000">₹1,000</button>
+            <button type="button" class="amount-chip" data-amount="2500">₹2,500</button>
+            <button type="button" class="amount-chip" data-amount="5000">₹5,000</button>
+            <button type="button" class="amount-chip" data-amount="10000">₹10,000</button>
+          </div>
+          <input type="number" id="custom-amount" class="input-field" value="1000" min="100" placeholder="Or enter custom amount (₹)" required style="margin-bottom: 1.25rem;" />
+
+          <div style="display: grid; gap: 0.85rem; margin-bottom: 1.5rem;">
+            <input type="text" class="input-field" placeholder="Full name" required />
+            <input type="tel" class="input-field" placeholder="Phone number" required />
+            <input type="email" class="input-field" placeholder="Email address" required />
+          </div>
+
+          <button type="submit" class="btn btn--primary" style="width: 100%;">Continue to complete your donation →</button>
+          <div class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="padding-top: 0; border: none;">
+      <span>© 2026 InAmigos Foundation. All Rights Reserved. · Made by <a href="https://soutrik.xyz" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; text-underline-offset: 3px; font-weight: 600;">Soutrik</a></span>
+      <a href="index.html">← Back to Home</a>
+    </div>
+  </footer>
+  <nav class="ios-dock" aria-label="Mobile quick dock">
+    <a href="index.html" class="ios-dock__item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="index.html#ongoing-projects" class="ios-dock__item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+      <span>Projects</span>
+    </a>
+    <a href="index.html#social-impact" class="ios-dock__item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+      <span>Impact</span>
+    </a>
+    <a href="donate.html" class="ios-dock__item is-active">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+      <span>Support</span>
+    </a>
+    <a href="about.html" class="ios-dock__item" aria-label="Explore all sections">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+      <span>Explore</span>
+    </a>
+  </nav>
+  <script src="js/main.js"></script>
+</body>
+</html>

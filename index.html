@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InAmigos Foundation — Uniting Minds for Change</title>
+  <meta name="description" content="InAmigos Foundation is a Section 8 registered non-profit founded in 2020 in Bilaspur, Chhattisgarh, creating social impact across India through education, food security, animal welfare, women's empowerment, sustainability, and skill development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Fixed iOS Liquid Bokeh Canvas -->
+  <div class="liquid-canvas" aria-hidden="true">
+    <span class="bokeh-orb bokeh-orb--1"></span>
+    <span class="bokeh-orb bokeh-orb--2"></span>
+    <span class="bokeh-orb bokeh-orb--3"></span>
+    <span class="bokeh-orb bokeh-orb--4"></span>
+  </div>
+
+  <!-- Smooth Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- ====================================================================
+       Header & Navigation
+       ==================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="InAmigos Foundation Home">
+        <svg class="brand-logo__mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="32" cy="10" r="4.2" fill="#E63946"/>
+          <path d="M26 16L32 25L38 16C36 14.5 28 14.5 26 16Z" fill="#E63946"/>
+          <circle cx="52" cy="24" r="4.2" fill="#7B2CBF"/>
+          <path d="M47 20L38 28L49 32C51 29 50 22 47 20Z" fill="#7B2CBF"/>
+          <circle cx="45" cy="49" r="4.2" fill="#1D9A58"/>
+          <path d="M48 42L37 37L40 49C43 49 47 46 48 42Z" fill="#1D9A58"/>
+          <circle cx="19" cy="49" r="4.2" fill="#F4A261"/>
+          <path d="M24 49L27 37L16 42C17 46 21 49 24 49Z" fill="#F4A261"/>
+          <circle cx="12" cy="24" r="4.2" fill="#0077B6"/>
+          <path d="M15 32L26 28L17 20C14 22 13 29 15 32Z" fill="#0077B6"/>
+          <circle cx="32" cy="32" r="9.5" fill="#E63946"/>
+          <text x="32" y="35.5" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="8.5" font-weight="800" letter-spacing="0.4">IAF</text>
+        </svg>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">InAmigos<sup>®</sup></span>
+          <span class="brand-logo__sub">FOUNDATION</span>
+          <span class="brand-logo__tagline">Uniting Minds for Change</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-nav-trigger aria-expanded="false">
+            About Us
+            <svg class="nav-link__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="our-story.html">Our Story</a>
+            <a href="milestones.html">Milestones</a>
+            <a href="vision-mission.html">Vision &amp; Mission</a>
+            <a href="values-approach.html">Values &amp; Approach</a>
+            <a href="leadership.html">Leadership Team</a>
+            <a href="governance.html">Governance &amp; Accountability</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-nav-trigger aria-expanded="false">
+            Our Work
+            <svg class="nav-link__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="causes.html">All Causes</a>
+            <a href="causes.html#sewa">Sewa</a>
+            <a href="causes.html#bachpanshala">BachpanShala</a>
+            <a href="causes.html#jeev">Jeev</a>
+            <a href="causes.html#udaan">Udaan</a>
+            <a href="causes.html#prakriti">Prakriti</a>
+            <a href="causes.html#vikas">Vikas</a>
+            <a href="causes.html#new">New</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-nav-trigger aria-expanded="false">
+            Get Involved
+            <svg class="nav-link__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="volunteer.html">Volunteer With Us</a>
+            <a href="volunteer.html#events">Events &amp; Activities</a>
+            <div class="nav-sub-group">
+              <button type="button" class="nav-sub-trigger" data-sub-trigger aria-expanded="false">
+                Intern With Us
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="nav-sub-panel">
+                <div>
+                  <a href="causes.html#vikas">Overview</a>
+                  <a href="volunteer.html">Browse Internship Opportunities</a>
+                </div>
+              </div>
+            </div>
+            <a href="volunteer.html#ambassador">Ambassador Programme</a>
+            <a href="volunteer.html#faculty">Honorary Faculty Members</a>
+            <a href="volunteer.html#csr">Corporate &amp; CSR Engagement</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-nav-trigger aria-expanded="false">
+            Resources
+            <svg class="nav-link__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="resources.html">Resource Centre</a>
+            <a href="resources.html#gallery">Gallery</a>
+            <a href="resources.html#reports">Annual Reports</a>
+            <a href="resources.html#reports">Financial Reports</a>
+            <a href="resources.html#certificates">Registration Certificates</a>
+            <a href="resources.html#blog">Blog &amp; Foundation Updates</a>
+            <a href="resources.html#stories">Stories of Change</a>
+            <a href="resources.html#testimonials">Testimonials</a>
+            <a href="resources.html#media">Media / Press</a>
+            <a href="resources.html#privacy">Privacy Policy</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link" data-nav-trigger aria-expanded="false">
+            Contact Us
+            <svg class="nav-link__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown" style="left: auto; right: 0; transform-origin: top right;">
+            <a href="contact.html">Get in Touch</a>
+            <a href="contact.html#faq">FAQ</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to light mode" aria-pressed="true" title="Toggle Light / Dark theme">
+          <svg class="theme-toggle__sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="theme-toggle__moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <span class="brand-logo__name">InAmigos<sup>®</sup> Foundation</span>
+      <button type="button" class="mobile-drawer__close" id="mobile-drawer-close" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav>
+      <div class="mobile-accordion-item"><a href="index.html" class="mobile-accordion-trigger">Home</a></div>
+
+      <div class="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+          About Us
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-accordion-panel">
+          <div>
+            <a href="our-story.html">Our Story</a>
+            <a href="milestones.html">Milestones</a>
+            <a href="vision-mission.html">Vision &amp; Mission</a>
+            <a href="values-approach.html">Values &amp; Approach</a>
+            <a href="leadership.html">Leadership Team</a>
+            <a href="governance.html">Governance &amp; Accountability</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+          Our Work
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-accordion-panel">
+          <div>
+            <a href="causes.html">All Causes</a>
+            <a href="causes.html#sewa">Sewa</a>
+            <a href="causes.html#bachpanshala">BachpanShala</a>
+            <a href="causes.html#jeev">Jeev</a>
+            <a href="causes.html#udaan">Udaan</a>
+            <a href="causes.html#prakriti">Prakriti</a>
+            <a href="causes.html#vikas">Vikas</a>
+            <a href="causes.html#new">New</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+          Get Involved
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-accordion-panel">
+          <div>
+            <a href="volunteer.html">Volunteer With Us</a>
+            <a href="volunteer.html#events">Events &amp; Activities</a>
+            <a href="causes.html#vikas">Intern With Us — Overview</a>
+            <a href="volunteer.html">Browse Internship Opportunities</a>
+            <a href="volunteer.html#ambassador">Ambassador Programme</a>
+            <a href="volunteer.html#faculty">Honorary Faculty Members</a>
+            <a href="volunteer.html#csr">Corporate &amp; CSR Engagement</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+          Resources
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-accordion-panel">
+          <div>
+            <a href="resources.html">Resource Centre</a>
+            <a href="resources.html#gallery">Gallery</a>
+            <a href="resources.html#reports">Annual Reports</a>
+            <a href="resources.html#reports">Financial Reports</a>
+            <a href="resources.html#certificates">Registration Certificates</a>
+            <a href="resources.html#blog">Blog &amp; Foundation Updates</a>
+            <a href="resources.html#stories">Stories of Change</a>
+            <a href="resources.html#testimonials">Testimonials</a>
+            <a href="resources.html#media">Media / Press</a>
+            <a href="resources.html#privacy">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mobile-accordion-item">
+        <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+          Contact Us
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-accordion-panel">
+          <div>
+            <a href="contact.html">Get in Touch</a>
+            <a href="contact.html#faq">FAQ</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div style="margin-top: 1.5rem; display: grid; gap: 0.75rem;">
+      <a href="donate.html" class="btn btn--primary" style="width: 100%;">Support a cause ♡</a>
+      <a href="volunteer.html" class="btn btn--outline-dark" style="width: 100%;">Join as Volunteer</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ==================================================================
+         1. Original Asymmetric Editorial Hero + Bento Collage
+         ================================================================== -->
+    <section class="hero-crystal" aria-label="Introduction">
+      <div class="container hero-crystal__grid">
+        <div class="hero-crystal__copy">
+          <h1 class="hero-crystal__title" data-reveal>
+            Compassion in <em>everyday</em> action across India.
+          </h1>
+          <p class="hero-crystal__lead" data-reveal data-reveal-delay="1">
+            <strong>InAmigos Foundation</strong> unites volunteers, youth, and changemakers across 28 states—turning collective empathy into measurable impact across education, food security, animal welfare, women’s empowerment, sustainability, and career skills.
+          </p>
+          <div class="hero-crystal__actions" data-reveal data-reveal-delay="2">
+            <a href="volunteer.html" class="btn btn--crystal">
+              Join Us / Volunteer
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#ongoing-projects" class="btn btn--glass">Explore Our Projects</a>
+          </div>
+        </div>
+
+        <!-- Automatic 2.5s Project Slideshow (Same 5 Projects as inamigosfoundation.org.in) -->
+        <div class="hero-slideshow-card" id="hero-auto-slideshow" data-reveal data-reveal-delay="2" aria-label="Featured projects slideshow">
+          <div class="hero-slideshow-track">
+            <a href="causes.html#bachpanshala" class="hero-slide is-active">
+              <img src="assets/bachpanshala-hero.jpg" alt="Project Bachpanshala" data-fallback />
+              <div class="hero-slide__overlay">
+                <span class="hero-slide__badge">Project Bachpanshala</span>
+                <div class="hero-slide__title">Nurturing young minds. Building bright futures.</div>
+                <p class="hero-slide__sub">Learning sessions, mentorship &amp; school supplies.</p>
+                <span class="hero-slide__btn">Explore Now →</span>
+              </div>
+            </a>
+            <a href="causes.html#udaan" class="hero-slide">
+              <img src="assets/udaan-hero.jpg" alt="Project Udaan" data-fallback />
+              <div class="hero-slide__overlay">
+                <span class="hero-slide__badge">Project Udaan</span>
+                <div class="hero-slide__title">Skills today. Independence tomorrow.</div>
+                <p class="hero-slide__sub">Vocational training &amp; women’s entrepreneurship.</p>
+                <span class="hero-slide__btn">Explore Now →</span>
+              </div>
+            </a>
+            <a href="causes.html#jeev" class="hero-slide">
+              <img src="assets/jeev-hero.jpg" alt="Project Jeev" data-fallback />
+              <div class="hero-slide__overlay">
+                <span class="hero-slide__badge">Project Jeev</span>
+                <div class="hero-slide__title">Compassion for every life.</div>
+                <p class="hero-slide__sub">Feeding, rescue &amp; shelter for stray animals.</p>
+                <span class="hero-slide__btn">Explore Now →</span>
+              </div>
+            </a>
+            <a href="causes.html#sewa" class="hero-slide">
+              <img src="assets/sewa-hero.jpg" alt="Project Sewa" data-fallback />
+              <div class="hero-slide__overlay">
+                <span class="hero-slide__badge">Project Sewa</span>
+                <div class="hero-slide__title">Serving humanity with compassion.</div>
+                <p class="hero-slide__sub">Volunteer-led food &amp; clothing drives.</p>
+                <span class="hero-slide__btn">Explore Now →</span>
+              </div>
+            </a>
+            <a href="causes.html#prakriti" class="hero-slide">
+              <img src="assets/prakriti-hero.jpg" alt="Project Prakriti" data-fallback />
+              <div class="hero-slide__overlay">
+                <span class="hero-slide__badge">Project Prakriti</span>
+                <div class="hero-slide__title">Plant for a better tomorrow.</div>
+                <p class="hero-slide__sub">Tree plantation &amp; conservation workshops.</p>
+                <span class="hero-slide__btn">Explore Now →</span>
+              </div>
+            </a>
+          </div>
+          <div class="hero-slide__dots" id="hero-slide-dots" style="position: absolute; top: 1rem; right: 1rem; z-index: 5;" aria-label="Slide indicators">
+            <button type="button" class="hero-slide__dot is-active" aria-label="Slide 1"></button>
+            <button type="button" class="hero-slide__dot" aria-label="Slide 2"></button>
+            <button type="button" class="hero-slide__dot" aria-label="Slide 3"></button>
+            <button type="button" class="hero-slide__dot" aria-label="Slide 4"></button>
+            <button type="button" class="hero-slide__dot" aria-label="Slide 5"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smooth Hashtag & Campaign Ticker -->
+    <div class="hashtag-marquee" aria-label="InAmigos Foundation campaigns">
+      <div class="hashtag-track">
+        <span>#InAmigos</span><span>•</span>
+        <span>#UnitingMindsForChange</span><span>•</span>
+        <span>#ProjectSewa</span><span>•</span>
+        <span>#BachpanShala</span><span>•</span>
+        <span>#ProjectJeev</span><span>•</span>
+        <span>#ProjectUdaan</span><span>•</span>
+        <span>#ProjectPrakriti</span><span>•</span>
+        <span>#ProjectVikas</span><span>•</span>
+        <span>#MissionLiFE</span><span>•</span>
+        <span>#InAmigos</span><span>•</span>
+        <span>#UnitingMindsForChange</span><span>•</span>
+        <span>#ProjectSewa</span><span>•</span>
+        <span>#BachpanShala</span><span>•</span>
+        <span>#ProjectJeev</span><span>•</span>
+        <span>#ProjectUdaan</span><span>•</span>
+        <span>#ProjectPrakriti</span><span>•</span>
+        <span>#ProjectVikas</span><span>•</span>
+        <span>#MissionLiFE</span>
+      </div>
+    </div>
+
+    <!-- ==================================================================
+         2. Foundation Overview Strip (Matches inamigosfoundation.org.in)
+         ================================================================== -->
+    <section class="overview-strip" aria-label="Foundation overview">
+      <div class="container">
+        <div class="overview-grid">
+          <p class="overview-lead" data-reveal>
+            A foundation.
+            <strong>A shared commitment.</strong>
+          </p>
+          <div class="overview-stat" data-reveal data-reveal-delay="1">
+            <div class="overview-stat__val">2020</div>
+            <div class="overview-stat__label">Our journey began</div>
+          </div>
+          <div class="overview-stat" data-reveal data-reveal-delay="2">
+            <div class="overview-stat__val">7</div>
+            <div class="overview-stat__label">7 programmes, one purpose</div>
+          </div>
+          <div class="overview-stat" data-reveal data-reveal-delay="3">
+            <div class="overview-stat__val">Section 8</div>
+            <div class="overview-stat__label">Registered non-profit</div>
+          </div>
+          <div data-reveal data-reveal-delay="4">
+            <a href="our-story.html" class="link-arrow">Get to know us ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         3. Our Work — Ongoing Projects & Their Purpose
+         ================================================================== -->
+    <section class="section-pad" id="ongoing-projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" data-reveal>Real work. <em>Lasting change.</em></h2>
+            <p class="section-subtitle" data-reveal data-reveal-delay="1" style="margin-top: 0.75rem;">Six grassroots programmes turning everyday empathy into measurable outcomes.</p>
+          </div>
+          <a href="causes.html" class="link-arrow" data-reveal>View detailed cause pages ↗</a>
+        </div>
+
+        <div class="causes-grid">
+          <article class="cause-card" data-reveal>
+            <div class="cause-card__media">
+              <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=80" alt="Project Sewa food and clothing drive" loading="lazy" data-fallback />
+            </div>
+            <div class="cause-card__body">
+              <div class="cause-card__top">
+                <span class="cause-card__cat">Food &amp; Clothing</span>
+              </div>
+              <h3 class="cause-card__title">Project Sewa</h3>
+              <p class="cause-card__desc">Serving humanity with compassion through volunteer-led food and essential clothing drives for underserved families.</p>
+              <div class="cause-card__impact">
+                <span>Impact: 50,000+ meals &amp; clothes</span>
+                <span>#ProjectSewa</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="cause-card" data-reveal data-reveal-delay="1">
+            <div class="cause-card__media">
+              <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="Project BachpanShala education" loading="lazy" data-fallback />
+            </div>
+            <div class="cause-card__body">
+              <div class="cause-card__top">
+                <span class="cause-card__cat">Children &amp; Education</span>
+              </div>
+              <h3 class="cause-card__title">Project BachpanShala</h3>
+              <p class="cause-card__desc">Nurturing young minds with learning sessions, mentorship, healthcare awareness, and school supplies in safe spaces.</p>
+              <div class="cause-card__impact">
+                <span>Purpose: Equal learning access</span>
+                <span>#BachpanShala</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="cause-card" data-reveal data-reveal-delay="2">
+            <div class="cause-card__media">
+              <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=900&q=80" alt="Project Jeev animal welfare" loading="lazy" data-fallback />
+            </div>
+            <div class="cause-card__body">
+              <div class="cause-card__top">
+                <span class="cause-card__cat">Animal Welfare</span>
+              </div>
+              <h3 class="cause-card__title">Project Jeev</h3>
+              <p class="cause-card__desc">Compassion for every life—delivering rescue, protection, daily feeding, and shelter support for stray animals.</p>
+              <div class="cause-card__impact">
+                <span>Purpose: Stray care &amp; rescue</span>
+                <span>#ProjectJeev</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="cause-card" data-reveal>
+            <div class="cause-card__media">
+              <img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41?auto=format&fit=crop&w=900&q=80" alt="Project Udaan women empowerment" loading="lazy" data-fallback />
+            </div>
+            <div class="cause-card__body">
+              <div class="cause-card__top">
+                <span class="cause-card__cat">Women’s Empowerment</span>
+              </div>
+              <h3 class="cause-card__title">Project Udaan</h3>
+              <p class="cause-card__desc">Skills today, independence tomorrow—supporting women through vocational training, entrepreneurship, and awareness.</p>
+              <div class="cause-card__impact">
+                <span>Purpose: Financial independence</span>
+                <span>#ProjectUdaan</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="cause-card" data-reveal data-reveal-delay="1">
+            <div class="cause-card__media">
+              <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=80" alt="Project Prakriti environment" loading="lazy" data-fallback />
+            </div>
+            <div class="cause-card__body">
+              <div class="cause-card__top">
+                <span class="cause-card__cat">Environment &amp; Sustainability</span>
+              </div>
+              <h3 class="cause-card__title">Project Prakriti</h3>
+              <p class="cause-card__desc">Plant for a better tomorrow through tree plantation, clean-up drives, water conservation, and Mission LiFE workshops.</p>
+              <div class="cause-card__impact">
+                <span>Purpose: Climate &amp; water care</span>
+                <span>#ProjectPrakriti</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="cause-card" data-reveal data-reveal-delay="2">
+            <div class="cause-card__media">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Project Vikas internships and skills" loading="lazy" data-fallback />
+            </div>
+            <div class="cause-card__body">
+              <div class="cause-card__top">
+                <span class="cause-card__cat">Skills &amp; Opportunity</span>
+              </div>
+              <h3 class="cause-card__title">Project Vikas</h3>
+              <p class="cause-card__desc">Transforming careers one internship at a time—building youth employability in content writing, outreach, and leadership.</p>
+              <div class="cause-card__impact">
+                <span>Impact: 30,000+ interns onboarded</span>
+                <span>#ProjectVikas</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         4. Our Story
+         ================================================================== -->
+    <section class="section-pad" id="about-ngo">
+      <div class="container story-grid">
+        <figure class="story-figure" data-reveal>
+          <div class="story-figure__frame">
+            <img src="assets/about-field.png" alt="InAmigos Foundation volunteers connecting with community elders" loading="lazy" data-fallback />
+          </div>
+          <figcaption class="story-figure__caption">Founded in Bilaspur, Chhattisgarh — uniting volunteers across 28 Indian states.</figcaption>
+        </figure>
+
+        <div class="story-content">
+          <h2 class="section-title" data-reveal>Born in Bilaspur. <em>Driven across India.</em></h2>
+          <p data-reveal data-reveal-delay="2">
+            Founded on <strong>September 23, 2020</strong> by <strong>Mr. Govind Shukla</strong>, InAmigos Foundation began in Bilaspur, Chhattisgarh with a simple belief: collective action can solve everyday challenges when communities come together.
+          </p>
+          <p data-reveal data-reveal-delay="3">
+            Guided by three core values—<strong>Participation, Collaboration, and Accountability</strong>—our volunteers, interns, and content writers drive on-ground relief and digital awareness campaigns across India.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.25rem;" data-reveal data-reveal-delay="4">
+            <a href="our-story.html" class="link-arrow">Read our full story &amp; leadership ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         5. Our Collective Reach — Social Impact
+         ================================================================== -->
+    <section class="section-pad" id="social-impact">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" data-reveal>Every number <em>is a life touched.</em></h2>
+            <p class="section-subtitle" data-reveal data-reveal-delay="1" style="margin-top: 0.75rem;">Every volunteer hour, content campaign, and field drive contributes to lasting change across India.</p>
+          </div>
+        </div>
+
+        <div class="reach-grid">
+          <div class="stat-card" data-reveal>
+            <div class="stat-card__num" data-count-to="50000" data-count-suffix="+">50,000+</div>
+            <div class="stat-card__label">Lives Impacted PAN India</div>
+          </div>
+          <div class="stat-card" data-reveal data-reveal-delay="1">
+            <div class="stat-card__num" data-count-to="200" data-count-suffix="+">200+</div>
+            <div class="stat-card__label">Active Field Volunteers</div>
+          </div>
+          <div class="stat-card" data-reveal data-reveal-delay="2">
+            <div class="stat-card__num" data-count-to="28">28</div>
+            <div class="stat-card__label">States Reached Across India</div>
+          </div>
+          <div class="stat-card" data-reveal data-reveal-delay="3">
+            <div class="stat-card__num" data-count-to="30000" data-count-suffix="+">30,000+</div>
+            <div class="stat-card__label">Youth Interns Onboarded (Vikas)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         6. Call-to-Action (Join Us / Volunteer / Support)
+         ================================================================== -->
+    <section class="section-pad" id="join-support">
+      <div class="container">
+        <div class="cta-banner" data-reveal>
+          <div class="cta-banner__body">
+            <h2 class="cta-banner__title">Your hands can <em>build tomorrow.</em></h2>
+            <p class="cta-banner__desc">Whether you volunteer on the ground, write impactful stories under Project Vikas, or support a cause financially—your contribution creates real change.</p>
+            <div class="cta-banner__actions">
+              <a href="volunteer.html" class="btn btn--crystal">Join Us / Volunteer</a>
+              <a href="donate.html" class="btn btn--glass">Support a Cause ♡</a>
+            </div>
+          </div>
+          <div class="cta-banner__media">
+            <img src="assets/support-drive.jpg" alt="InAmigos Foundation volunteer sharing food and support in the community" loading="lazy" data-fallback />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         7. Explore Section (Everything after Support)
+         ================================================================== -->
+    <div id="explore">
+      <section class="section-pad" id="campaigns">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" data-reveal>Stories that <em>spark action.</em></h2>
+            <p class="section-subtitle" data-reveal data-reveal-delay="1" style="margin-top: 0.75rem;">How our content writers, educators, and community chapters spark awareness online and on the ground.</p>
+          </div>
+        </div>
+
+        <div class="cards-3-grid">
+          <article class="blog-card" data-reveal>
+            <div class="blog-card__body">
+              <span class="blog-card__cat">Water Conservation Campaign</span>
+              <h3 class="blog-card__title">World Water Day &amp; Save Water, Save Life</h3>
+              <p class="blog-card__excerpt">With less than 1% of Earth’s water accessible for safe human use, InAmigos hosted interactive sessions inspiring responsible water habits.</p>
+              <div class="hashtag-pills">
+                <span class="hashtag-pill">#InAmigos</span>
+                <span class="hashtag-pill">#SaveWater</span>
+                <span class="hashtag-pill">#WorldWaterDay</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card" data-reveal data-reveal-delay="1">
+            <div class="blog-card__body">
+              <span class="blog-card__cat">Sustainability Advocacy</span>
+              <h3 class="blog-card__title">Mission LiFE: Lifestyle for Environment</h3>
+              <p class="blog-card__excerpt">Aligned with the global COP26 Mission LiFE movement, our writers and volunteers share everyday eco-friendly practices for a greener tomorrow.</p>
+              <div class="hashtag-pills">
+                <span class="hashtag-pill">#MissionLiFE</span>
+                <span class="hashtag-pill">#ProjectPrakriti</span>
+                <span class="hashtag-pill">#Sustainability</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card" data-reveal data-reveal-delay="2">
+            <div class="blog-card__body">
+              <span class="blog-card__cat">Education &amp; STEM Outreach</span>
+              <h3 class="blog-card__title">Women &amp; Girls in Science (Rohtak)</h3>
+              <p class="blog-card__excerpt">Celebrating women pioneers in STEM and encouraging young girls to pursue science careers, alongside our International Day of Happiness drive.</p>
+              <div class="hashtag-pills">
+                <span class="hashtag-pill">#WomenInSTEM</span>
+                <span class="hashtag-pill">#ProjectUdaan</span>
+                <span class="hashtag-pill">#InAmigos</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         8. Visual Gallery Carousel
+         ================================================================== -->
+    <section class="section-pad" id="gallery">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 1.5rem;">
+          <div>
+            <h2 class="section-title" data-reveal>Moments <em>from the ground.</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-track" id="gallery-track">
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1593113630400-ea4288922497?auto=format&fit=crop&w=800&q=80" alt="Food distribution drive" loading="lazy" data-fallback />
+            <div class="gallery-card__overlay">
+              <span class="gallery-card__tag">Sewa</span>
+              <h3 class="gallery-card__title">Community food distribution drive</h3>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Children at a learning session" loading="lazy" data-fallback />
+            <div class="gallery-card__overlay">
+              <span class="gallery-card__tag">BachpanShala</span>
+              <h3 class="gallery-card__title">Children at a learning session</h3>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80" alt="Volunteer feeding stray dogs" loading="lazy" data-fallback />
+            <div class="gallery-card__overlay">
+              <span class="gallery-card__tag">Jeev</span>
+              <h3 class="gallery-card__title">Volunteer feeding &amp; caring for strays</h3>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80" alt="Women in a skill training session" loading="lazy" data-fallback />
+            <div class="gallery-card__overlay">
+              <span class="gallery-card__tag">Udaan</span>
+              <h3 class="gallery-card__title">Women’s skill &amp; livelihood workshop</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <!-- ====================================================================
+       Footer
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">InAmigos Foundation · Uniting Minds for Change</div>
+          <p class="footer-about">Section 8 registered non-profit founded in 2020 in Bilaspur, Chhattisgarh, working PAN India across 28 states.</p>
+          <p style="font-size: 0.86rem; color: var(--text-secondary);">
+            Ward No. 5, Gram Post, Sipat Ujwal Nagar, Bilaspur, Chhattisgarh — 495555<br />
+            +91 626 730 9902 · support@inamigosfoundation.org.in
+          </p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/InAmigos/#" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="InAmigos on Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/inamigosiaf/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="InAmigos on Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Projects</h4>
+          <ul class="footer-links">
+            <li><a href="causes.html#sewa">Project Sewa</a></li>
+            <li><a href="causes.html#bachpanshala">BachpanShala</a></li>
+            <li><a href="causes.html#jeev">Project Jeev</a></li>
+            <li><a href="causes.html#udaan">Project Udaan</a></li>
+            <li><a href="causes.html#prakriti">Project Prakriti</a></li>
+            <li><a href="causes.html#vikas">Project Vikas</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get Involved</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="volunteer.html">Volunteer With Us</a></li>
+            <li><a href="donate.html">Support a Cause</a></li>
+            <li><a href="contact.html">Contact &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Credentials</h4>
+          <ul class="cred-list">
+            <li class="cred-item">✓ Section 8 Registered</li>
+            <li class="cred-item">✓ 80G &amp; 12A Certified</li>
+            <li class="cred-item">✓ CSR-1 Registered</li>
+            <li class="cred-item">✓ NITI Aayog Registered</li>
+            <li class="cred-item">✓ ISO 9001:2015 Certified</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 InAmigos Foundation. All Rights Reserved.</span>
+        <span>Made by <a href="https://soutrik.xyz" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; text-underline-offset: 3px; font-weight: 600;">Soutrik</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- iOS Liquid Glass Floating Mobile Dock -->
+  <nav class="ios-dock" aria-label="Mobile quick dock">
+    <a href="#" class="ios-dock__item is-active">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#ongoing-projects" class="ios-dock__item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+      <span>Projects</span>
+    </a>
+    <a href="#social-impact" class="ios-dock__item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+      <span>Impact</span>
+    </a>
+    <a href="#join-support" class="ios-dock__item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+      <span>Support</span>
+    </a>
+    <a href="#explore" class="ios-dock__item" aria-label="Explore campaigns and gallery">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+      <span>Explore</span>
+    </a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

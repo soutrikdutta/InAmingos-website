@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillBridge Academy — Future-Ready Digital &amp; AI Education</title>
+  <meta name="description" content="SkillBridge Academy bridges the urban-rural skill gap with accessible AI literacy, web development bootcamps, career mentorship, and campus workshops." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Ambient Liquid Glass Backdrop -->
+  <div class="liquid-backdrop" aria-hidden="true">
+    <span class="liquid-orb liquid-orb--teal"></span>
+    <span class="liquid-orb liquid-orb--amber"></span>
+    <span class="liquid-orb liquid-orb--indigo"></span>
+    <span class="liquid-orb liquid-orb--mint"></span>
+  </div>
+
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- ===================================================================
+       Floating Rounded Liquid-Glass Header (Aceternity Floating Navbar)
+       =================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#home" class="brand" aria-label="SkillBridge Academy Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#0F766E"/>
+            <path d="M9 24C12.5 16.5 23.5 16.5 27 24" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M12.5 24C14.8 19.8 21.2 19.8 23.5 24" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="18" cy="12" r="3" fill="#FBBF24"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">SkillBridge</span>
+          <span class="brand__sub">ACADEMY</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active" data-nav-section="home">Home</a>
+        <a href="#about" class="nav-link" data-nav-section="about">About</a>
+        <a href="#services" class="nav-link" data-nav-section="services">Services</a>
+        <a href="#process" class="nav-link" data-nav-section="process">Roadmap</a>
+        <a href="#stories" class="nav-link" data-nav-section="stories">Stories</a>
+        <a href="#faq" class="nav-link" data-nav-section="faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn--primary btn--sm">Start Learning</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-nav__link">Home</a>
+        <a href="#about" class="mobile-nav__link">About</a>
+        <a href="#services" class="mobile-nav__link">Services &amp; Programs</a>
+        <a href="#process" class="mobile-nav__link">Learning Roadmap</a>
+        <a href="#stories" class="mobile-nav__link">Learner Stories</a>
+        <a href="#faq" class="mobile-nav__link">FAQ</a>
+        <a href="#contact" class="btn btn--primary btn--full">Start Learning</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         Hero / Homepage Section
+         =================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero__bg-pattern" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            AI-Powered Education Initiative
+          </span>
+          <h1 class="hero__title">
+            Future-ready skills for every learner, <em>everywhere.</em>
+          </h1>
+          <p class="hero__subtitle">
+            SkillBridge Academy helps students, career-switchers, and local institutions turn curiosity into real digital careers through guided AI literacy, project-first bootcamps, and 1-on-1 mentorship.
+          </p>
+          <div class="hero__cta-group">
+            <a href="#services" class="btn btn--primary btn--lg">
+              Explore Services
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#process" class="btn btn--ghost btn--lg">How It Works</a>
+          </div>
+
+          <div class="hero__trust">
+            <div class="avatar-stack" aria-hidden="true">
+              <span class="avatar" style="background:#0F766E;">AP</span>
+              <span class="avatar" style="background:#D97706;">RK</span>
+              <span class="avatar" style="background:#1E40AF;">MS</span>
+              <span class="avatar" style="background:#9333EA;">SN</span>
+            </div>
+            <p class="hero__trust-text">
+              Trusted by <strong>12,500+ learners</strong> across 40+ partner colleges &amp; community centers
+            </p>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero-card">
+            <div class="hero-card__header">
+              <span class="pill pill--teal">Cohort 2027 Open</span>
+              <span class="hero-card__meta">Self-paced &amp; Live</span>
+            </div>
+            <div class="hero-card__body">
+              <div class="hero-illustration" aria-hidden="true">
+                <svg viewBox="0 0 420 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="420" height="210" rx="16" fill="#F0FDFA"/>
+                  <!-- Soft ambient circles -->
+                  <circle cx="350" cy="48" r="56" fill="#CCFBF1" opacity="0.7"/>
+                  <circle cx="70" cy="175" r="46" fill="#FEF3C7" opacity="0.8"/>
+                  <!-- Stylized laptop / learning workspace -->
+                  <rect x="92" y="42" width="236" height="128" rx="12" fill="#0F172A"/>
+                  <rect x="102" y="52" width="216" height="106" rx="6" fill="#FFFFFF"/>
+                  <!-- Code/UI blocks inside screen -->
+                  <rect x="116" y="66" width="68" height="10" rx="5" fill="#0F766E"/>
+                  <rect x="116" y="84" width="110" height="6" rx="3" fill="#CBD5E1"/>
+                  <rect x="116" y="96" width="88" height="6" rx="3" fill="#CBD5E1"/>
+                  <rect x="116" y="114" width="58" height="32" rx="6" fill="#F0FDFA" stroke="#99F6E4"/>
+                  <rect x="182" y="114" width="58" height="32" rx="6" fill="#FFFBEB" stroke="#FDE68A"/>
+                  <rect x="248" y="114" width="56" height="32" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+                  <circle cx="288" cy="76" r="14" fill="#F59E0B" opacity="0.22"/>
+                  <path d="M283 76L286.5 79.5L294 72" stroke="#D97706" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <!-- Base -->
+                  <path d="M72 174H348L334 184H86L72 174Z" fill="#334155"/>
+                </svg>
+              </div>
+              <div class="stat-grid">
+                <div class="stat-tile">
+                  <span class="stat-tile__value" data-counter="12500" data-suffix="+">12,500+</span>
+                  <span class="stat-tile__label">Active Learners</span>
+                </div>
+                <div class="stat-tile">
+                  <span class="stat-tile__value" data-counter="24" data-suffix="+">24+</span>
+                  <span class="stat-tile__label">Guided Tracks</span>
+                </div>
+                <div class="stat-tile">
+                  <span class="stat-tile__value" data-counter="92" data-suffix="%">92%</span>
+                  <span class="stat-tile__label">Completion Rate</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Partner Strip
+         =================================================================== -->
+    <section class="partner-strip" aria-label="Partner institutions">
+      <div class="container partner-strip__inner">
+        <span class="partner-strip__label">Collaborating with educators &amp; communities</span>
+        <div class="partner-strip__logos">
+          <span>CivicTech Labs</span>
+          <span>VidyaSetu Trust</span>
+          <span>NorthStar Colleges</span>
+          <span>OpenLearn India</span>
+          <span>RuralCode Network</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         About Section
+         =================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-tag">About SkillBridge</span>
+            <h2 class="section-title">Closing the gap between <em>classroom theory</em> and real-world work.</h2>
+          </div>
+          <p class="section-lead">
+            Millions of bright students graduate without practical exposure to modern digital and AI workflows. We combine clear mentorship, bilingual resources, and hands-on capstone projects so geography never limits opportunity.
+          </p>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-panel reveal">
+            <div class="tab-switch" role="tablist" aria-label="Mission and Vision">
+              <button class="tab-switch__btn is-active" type="button" role="tab" aria-selected="true" data-tab-target="mission">Our Mission</button>
+              <button class="tab-switch__btn" type="button" role="tab" aria-selected="false" data-tab-target="vision">Our Vision</button>
+              <button class="tab-switch__btn" type="button" role="tab" aria-selected="false" data-tab-target="story">Our Story</button>
+            </div>
+
+            <div class="tab-panel is-active" data-tab-panel="mission">
+              <h3>Practical digital fluency, built for everyone.</h3>
+              <p>
+                We design affordable, structured learning pathways that guide beginners from zero experience to portfolio-ready confidence in AI tools, web development, data fundamentals, and workplace communication.
+              </p>
+              <ul class="check-list">
+                <li>Zero-jargon modules accessible on mobile and low-bandwidth connections</li>
+                <li>Real-world mini-projects reviewed by practicing industry mentors</li>
+                <li>Scholarship seats reserved for rural and first-generation learners</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" data-tab-panel="vision" hidden>
+              <h3>A future where talent wins regardless of pin code.</h3>
+              <p>
+                By 2030, SkillBridge aims to empower 100,000+ learners across tier-2, tier-3, and rural regions to participate confidently in the AI-enabled economy as builders, educators, and entrepreneurs.
+              </p>
+              <ul class="check-list">
+                <li>Community-run study circles in 200+ colleges and local hubs</li>
+                <li>Open-source project kits reused freely by partner NGOs and schools</li>
+                <li>Long-term alumni mentorship network giving back to new cohorts</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" data-tab-panel="story" hidden>
+              <h3>Started in a single weekend study group.</h3>
+              <p>
+                SkillBridge began in 2023 when three engineers and two college lecturers hosted a free weekend workshop on building websites with AI assistants. Within six months, 800 students joined from neighboring towns—proving that structured guidance matters more than expensive degrees.
+              </p>
+              <ul class="check-list">
+                <li>2023: First cohort of 45 learners completed live portfolio sites</li>
+                <li>2025: Expanded to 40+ partner schools, NGOs, and youth centers</li>
+                <li>2026: Launched AI Literacy &amp; No-Code Launchpad for non-CS majors</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="pillars-stack">
+            <article class="pillar-card reveal">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <h3>Accessible by Design</h3>
+                <p>Short, mobile-friendly lessons with transcripts, bilingual summaries, and flexible weekend live labs.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-card__icon pillar-card__icon--amber" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <h3>Project-First Curriculum</h3>
+                <p>Every module ends with a shippable artifact—a website, dashboard, case study, or workflow prototype.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-card__icon pillar-card__icon--blue" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div>
+                <h3>Mentor-Led Accountability</h3>
+                <p>Small peer pods and weekly office hours keep learners unblocked and consistent through graduation.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Services & Programs Section
+         =================================================================== -->
+    <section class="section section--muted" id="services">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-tag">Services &amp; Programs</span>
+          <h2 class="section-title">Structured pathways tailored to your <em>goal.</em></h2>
+          <p class="section-lead">
+            Explore our core learning programs, mentorship services, and institutional workshops designed to move you from learner to builder.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter services by category">
+          <button class="filter-btn is-active" type="button" data-filter="all">All Services</button>
+          <button class="filter-btn" type="button" data-filter="bootcamp">Bootcamps</button>
+          <button class="filter-btn" type="button" data-filter="mentorship">Mentorship</button>
+          <button class="filter-btn" type="button" data-filter="institutional">Workshops &amp; Schools</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <article class="service-card reveal" data-category="bootcamp"
+            data-title="AI &amp; Prompt Literacy"
+            data-duration="4 Weeks · Beginner"
+            data-format="Hybrid (Recorded + Weekly Live Lab)"
+            data-summary="Learn practical AI workflows for research, writing, data summarization, and responsible verification across academic and workplace projects."
+            data-deliverables="Prompt playbook, research assistant workflow, evaluated capstone brief">
+            <div class="service-card__top">
+              <span class="pill pill--teal">Bootcamp</span>
+              <span class="service-card__duration">4 Weeks</span>
+            </div>
+            <h3>AI &amp; Prompt Literacy</h3>
+            <p>Master everyday AI tools for research, documentation, analysis, and ethical problem-solving—no coding required.</p>
+            <ul class="service-card__meta">
+              <li>Level: Beginner</li>
+              <li>Output: Personal AI Toolkit</li>
+            </ul>
+            <button class="service-card__action" type="button" data-open-service>View details &amp; apply →</button>
+          </article>
+
+          <article class="service-card reveal" data-category="bootcamp"
+            data-title="Web Design &amp; Frontend Studio"
+            data-duration="8 Weeks · Beginner–Intermediate"
+            data-format="Cohort-based Live + Code Reviews"
+            data-summary="Build responsive, accessible websites using semantic HTML, modern CSS, JavaScript, and AI-assisted prototyping workflows."
+            data-deliverables="3 deployed responsive websites, GitHub portfolio, accessibility audit report">
+            <div class="service-card__top">
+              <span class="pill pill--teal">Bootcamp</span>
+              <span class="service-card__duration">8 Weeks</span>
+            </div>
+            <h3>Web Design &amp; Frontend Studio</h3>
+            <p>Combine UI fundamentals with HTML, CSS, JavaScript, and AI code assistants to ship fast, responsive sites.</p>
+            <ul class="service-card__meta">
+              <li>Level: Beginner–Int.</li>
+              <li>Output: Live Portfolio Site</li>
+            </ul>
+            <button class="service-card__action" type="button" data-open-service>View details &amp; apply →</button>
+          </article>
+
+          <article class="service-card reveal" data-category="bootcamp"
+            data-title="Data Storytelling &amp; Analytics"
+            data-duration="6 Weeks · Beginner"
+            data-format="Hands-on Lab Sessions"
+            data-summary="Turn raw spreadsheets and survey datasets into clean charts, executive summaries, and actionable insights for NGOs and businesses."
+            data-deliverables="Cleaned dataset workbook, interactive dashboard, 1-page insight report">
+            <div class="service-card__top">
+              <span class="pill pill--teal">Bootcamp</span>
+              <span class="service-card__duration">6 Weeks</span>
+            </div>
+            <h3>Data Storytelling &amp; Analytics</h3>
+            <p>Clean, visualize, and explain real datasets using spreadsheets, SQL basics, and AI-guided chart critique.</p>
+            <ul class="service-card__meta">
+              <li>Level: Beginner</li>
+              <li>Output: Impact Dashboard</li>
+            </ul>
+            <button class="service-card__action" type="button" data-open-service>View details &amp; apply →</button>
+          </article>
+
+          <article class="service-card reveal" data-category="mentorship"
+            data-title="1-on-1 Career Mentorship"
+            data-duration="4 Sessions · All Levels"
+            data-format="Private Video Reviews"
+            data-summary="Get personalized feedback from industry professionals on your learning roadmap, portfolio projects, LinkedIn profile, and interview readiness."
+            data-deliverables="Custom 90-day skill roadmap, annotated resume review, mock interview scorecard">
+            <div class="service-card__top">
+              <span class="pill pill--amber">Mentorship</span>
+              <span class="service-card__duration">4 Sessions</span>
+            </div>
+            <h3>1-on-1 Career Mentorship</h3>
+            <p>Direct guidance from engineers, designers, and educators to clarify your path and review real work.</p>
+            <ul class="service-card__meta">
+              <li>Level: All Levels</li>
+              <li>Output: 90-Day Action Plan</li>
+            </ul>
+            <button class="service-card__action" type="button" data-open-service>View details &amp; apply →</button>
+          </article>
+
+          <article class="service-card reveal" data-category="mentorship"
+            data-title="Portfolio &amp; Resume Lab"
+            data-duration="2 Weeks · Career Prep"
+            data-format="Peer Sprint + Mentor Critique"
+            data-summary="Polish your resume, project case studies, and personal narrative so recruiters immediately understand your strengths and practical impact."
+            data-deliverables="ATS-ready resume, 2 polished case studies, outreach template kit">
+            <div class="service-card__top">
+              <span class="pill pill--amber">Mentorship</span>
+              <span class="service-card__duration">2 Weeks</span>
+            </div>
+            <h3>Portfolio &amp; Resume Lab</h3>
+            <p>Transform raw projects into sharp case studies and an ATS-friendly resume with mentor feedback.</p>
+            <ul class="service-card__meta">
+              <li>Level: Career Prep</li>
+              <li>Output: Job-Ready Profile</li>
+            </ul>
+            <button class="service-card__action" type="button" data-open-service>View details &amp; apply →</button>
+          </article>
+
+          <article class="service-card reveal" data-category="institutional"
+            data-title="Campus &amp; NGO Workshops"
+            data-duration="1–3 Days · Custom Groups"
+            data-format="On-site or Virtual Delivery"
+            data-summary="Tailored bootcamps for colleges, non-profits, and community teams to adopt practical AI productivity and digital publishing workflows."
+            data-deliverables="Custom slide deck, live build clinic, reusable facilitator handbook">
+            <div class="service-card__top">
+              <span class="pill pill--blue">Institutional</span>
+              <span class="service-card__duration">1–3 Days</span>
+            </div>
+            <h3>Campus &amp; NGO Workshops</h3>
+            <p>High-energy workshops helping colleges and non-profits build websites, reports, and AI workflows together.</p>
+            <ul class="service-card__meta">
+              <li>Group: 25–300 Learners</li>
+              <li>Output: Facilitator Kit</li>
+            </ul>
+            <button class="service-card__action" type="button" data-open-service>View details &amp; apply →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Learning Roadmap / Process Section
+         =================================================================== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-tag">Learning Roadmap</span>
+          <h2 class="section-title">How you go from beginner to <em>builder.</em></h2>
+          <p class="section-lead">
+            A repeatable four-step framework ensures every cohort finishes with real skills, not just video watch time.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-card__num">01</span>
+            <h3>Assess &amp; Match</h3>
+            <p>Share your background and goals in a quick 3-minute diagnostic so we place you in the right track and peer pod.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-card__num">02</span>
+            <h3>Learn by Doing</h3>
+            <p>Follow bite-sized lessons paired with guided AI sandboxes and live weekend Q&amp;A labs to remove blockers fast.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-card__num">03</span>
+            <h3>Build &amp; Ship</h3>
+            <p>Create a real portfolio project—like a responsive community site or impact dashboard—and receive mentor feedback.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-card__num">04</span>
+            <h3>Launch &amp; Grow</h3>
+            <p>Present at Demo Day, earn a verified project badge, and tap into alumni mentorship for internships and freelance work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Learner Stories / Testimonials
+         =================================================================== -->
+    <section class="section section--dark" id="stories">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-tag section-tag--light">Learner Stories</span>
+            <h2 class="section-title section-title--light">Real outcomes from <em>curious learners.</em></h2>
+          </div>
+          <p class="section-lead section-lead--light">
+            Our structure focuses on clarity and finished projects—giving students tangible proof of what they can build.
+          </p>
+        </div>
+
+        <div class="stories-grid">
+          <article class="story-card reveal">
+            <p class="story-card__quote">
+              “Before SkillBridge, I only watched tutorials and never finished anything. In eight weeks I designed, coded, and deployed a real website for our college eco-club.”
+            </p>
+            <div class="story-card__author">
+              <span class="avatar avatar--lg" style="background:#0F766E;">AS</span>
+              <div>
+                <strong>Ananya Sharma</strong>
+                <span>Web Design Studio · Final Year B.Sc.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card reveal">
+            <p class="story-card__quote">
+              “The AI &amp; Prompt Literacy track taught me how to structure research and verify outputs properly. It completely changed how our small NGO prepares monthly donor reports.”
+            </p>
+            <div class="story-card__author">
+              <span class="avatar avatar--lg" style="background:#D97706;">RV</span>
+              <div>
+                <strong>Rohan Verma</strong>
+                <span>AI Literacy Track · Program Coordinator</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card reveal">
+            <p class="story-card__quote">
+              “My 1-on-1 mentor helped me turn two class assignments into sharp portfolio case studies. I landed my first remote internship three weeks after Demo Day.”
+            </p>
+            <div class="story-card__author">
+              <span class="avatar avatar--lg" style="background:#2563EB;">MK</span>
+              <div>
+                <strong>Meera Kulkarni</strong>
+                <span>Career Mentorship · Junior Analyst</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Practical AI Workflow Callout (Connects to Task 2 Objective)
+         =================================================================== -->
+    <section class="section section--tight" id="ai-workflow">
+      <div class="container">
+        <div class="ai-banner reveal">
+          <div class="ai-banner__copy">
+            <span class="section-tag">Task 2 Reflection · AI in Practice</span>
+            <h2>Built to demonstrate <em>practical AI-powered web creation.</em></h2>
+            <p>
+              This website illustrates how AI tools accelerate real-world projects: rapidly structuring information architecture, drafting cohesive domain copy, generating responsive layout systems, and adding accessible interactivity—while relying on human judgment for clarity, restraint, and usability.
+            </p>
+          </div>
+          <div class="ai-banner__grid">
+            <div class="ai-stat">
+              <strong>01 · Ideation</strong>
+              <span>Domain research, persona mapping &amp; section hierarchy</span>
+            </div>
+            <div class="ai-stat">
+              <strong>02 · Copywriting</strong>
+              <span>Clear, realistic headlines, service specs &amp; FAQs</span>
+            </div>
+            <div class="ai-stat">
+              <strong>03 · UI System</strong>
+              <span>Semantic HTML5, CSS variables, responsive grids &amp; SVG art</span>
+            </div>
+            <div class="ai-stat">
+              <strong>04 · Interactivity</strong>
+              <span>Category filters, tabs, modal preview, FAQ &amp; form logic</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         FAQ Section
+         =================================================================== -->
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div class="reveal">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Quick answers before you <em>join.</em></h2>
+          <p class="section-lead">
+            Have another question? Reach out using the inquiry form and our team will reply within one business day.
+          </p>
+        </div>
+
+        <div class="accordion reveal" id="faqAccordion">
+          <div class="accordion__item is-open">
+            <button class="accordion__trigger" type="button" aria-expanded="true">
+              <span>Do I need prior coding experience to join SkillBridge?</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__content">
+              <p>No. Our AI Literacy and Data Storytelling tracks start from absolute fundamentals, and our Web Design Studio guides beginners step by step through semantic HTML, CSS, and JavaScript.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              <span>How much time should I commit each week?</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__content">
+              <p>Most learners spend 4 to 6 hours per week—combining short self-paced lessons during the week with a single 90-minute live weekend lab or mentor review.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              <span>Can colleges or NGOs request custom workshops?</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__content">
+              <p>Yes. Select “Campus &amp; NGO Workshops” in the inquiry form below with your group size and preferred dates, and we will share a tailored syllabus and facilitator plan.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              <span>Are scholarships available for students?</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__content">
+              <p>Yes. Every cohort reserves scholarship seats for students from government colleges, rural districts, and partner non-profit communities. Mention your interest in the enrollment form.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Contact & Enrollment Section
+         =================================================================== -->
+    <section class="section section--muted" id="contact">
+      <div class="container contact-layout">
+        <div class="reveal">
+          <span class="section-tag">Enroll or Partner</span>
+          <h2 class="section-title">Start your learning journey <em>today.</em></h2>
+          <p class="section-lead">
+            Tell us which program or workshop fits your goals. You will get a confirmation immediately in this demo experience.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <strong>Email</strong>
+              <span>hello@skillbridge-demo.org</span>
+            </div>
+            <div class="contact-item">
+              <strong>Office Hours</strong>
+              <span>Mon–Sat · 10:00 AM – 6:30 PM IST</span>
+            </div>
+            <div class="contact-item">
+              <strong>Locations</strong>
+              <span>Online nationwide + Partner Campus Hubs</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="enrollForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="e.g., Priya Nair" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="priya@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="serviceSelect">Select Service or Program *</label>
+            <select id="serviceSelect" name="service" required>
+              <option value="">Choose a program...</option>
+              <option value="AI & Prompt Literacy">AI &amp; Prompt Literacy (4 Weeks)</option>
+              <option value="Web Design & Frontend Studio">Web Design &amp; Frontend Studio (8 Weeks)</option>
+              <option value="Data Storytelling & Analytics">Data Storytelling &amp; Analytics (6 Weeks)</option>
+              <option value="1-on-1 Career Mentorship">1-on-1 Career Mentorship (4 Sessions)</option>
+              <option value="Portfolio & Resume Lab">Portfolio &amp; Resume Lab (2 Weeks)</option>
+              <option value="Campus & NGO Workshops">Campus &amp; NGO Workshops (1–3 Days)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="goalMessage">Your Learning Goal or Workshop Details</label>
+            <textarea id="goalMessage" name="goal" rows="4" placeholder="Share what you hope to build or ask about scholarship seats..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--lg btn--full">Submit Application</button>
+          <p class="form-note">Demo notice: Form validation runs locally in your browser; no personal data is transmitted externally.</p>
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       Footer
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand--light">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="10" fill="#14B8A6"/>
+              <path d="M9 24C12.5 16.5 23.5 16.5 27 24" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M12.5 24C14.8 19.8 21.2 19.8 23.5 24" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="18" cy="12" r="3" fill="#FBBF24"/>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">SkillBridge</span>
+            <span class="brand__sub">ACADEMY</span>
+          </span>
+        </a>
+        <p>Empowering curious learners with practical AI, web, and career skills. Created as a Task 2 demonstration of AI-powered website creation.</p>
+      </div>
+
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services &amp; Programs</a></li>
+          <li><a href="#process">Learning Roadmap</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#stories">Learner Stories</a></li>
+          <li><a href="#ai-workflow">AI Build Reflection</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Apply Now</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Tracks</h4>
+        <ul>
+          <li><a href="#services">AI &amp; Prompt Literacy</a></li>
+          <li><a href="#services">Web Design Studio</a></li>
+          <li><a href="#services">Data Storytelling</a></li>
+          <li><a href="#services">Campus Workshops</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================
+       Service Detail Modal
+       =================================================================== -->
+  <div class="modal" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" aria-label="Close modal" data-close-modal>×</button>
+      <span class="pill pill--teal" id="modalCategory">Program</span>
+      <h3 class="modal__title" id="modalTitle">Program Title</h3>
+      <p class="modal__meta" id="modalDuration"></p>
+      <p class="modal__summary" id="modalSummary"></p>
+      <div class="modal__box">
+        <strong>Format:</strong> <span id="modalFormat"></span><br />
+        <strong>Key Deliverables:</strong> <span id="modalDeliverables"></span>
+      </div>
+      <div class="modal__actions">
+        <button class="btn btn--primary" type="button" id="modalApplyBtn">Apply for this program</button>
+        <button class="btn btn--ghost" type="button" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+       Mobile Liquid-Glass Floating Bottom Dock (Aceternity Floating Dock)
+       =================================================================== -->
+  <nav class="mobile-dock" id="mobileDock" aria-label="Quick mobile navigation">
+    <a href="#home" class="mobile-dock__item is-active" data-nav-section="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 10.5L12 3l9 7.5"/>
+        <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+      </svg>
+      <span>Home</span>
+    </a>
+    <a href="#about" class="mobile-dock__item" data-nav-section="about">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/>
+        <line x1="12" y1="8" x2="12" y2="8.01"/>
+        <line x1="12" y1="12" x2="12" y2="16"/>
+      </svg>
+      <span>About</span>
+    </a>
+    <a href="#services" class="mobile-dock__item" data-nav-section="services">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+      <span>Services</span>
+    </a>
+    <a href="#process" class="mobile-dock__item" data-nav-section="process">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="6" cy="6" r="2.5"/>
+        <circle cx="18" cy="18" r="2.5"/>
+        <path d="M8.5 6H14a3 3 0 0 1 0 6h-4a3 3 0 0 0 0 6h5.5"/>
+      </svg>
+      <span>Road</span>
+    </a>
+    <a href="#contact" class="mobile-dock__item mobile-dock__item--cta" data-nav-section="contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 2L11 13"/>
+        <path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+      </svg>
+      <span>Apply</span>
+    </a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
